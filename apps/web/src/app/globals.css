@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-tarmac: #221F1C;
+    --color-workshop-ash: #EDEAE2;
+    --color-indicator-amber: #D98A1F;
+    --color-coolant-teal: #2F7D6B;
+    --color-brake-rust: #B3402F;
+    --color-chrome-silver: #9B968C;
+  }
+}
+
+@layer utilities {
+  .font-tabular {
+    font-variant-numeric: tabular-nums;
+  }
+}
